@@ -11,7 +11,7 @@ on:
 jobs:
   deploy-lambda: # Name of our job
     runs-on: ubuntu-latest # Sets or specifies the runner
-    stepes:
+    steps:
     - uses: actions/checkout@v2
 
     - name: Set Up Python # Sets up our python environment
