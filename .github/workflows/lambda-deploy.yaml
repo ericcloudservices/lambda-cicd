@@ -8,7 +8,7 @@ on:
     paths:
       - 'lambda/'
 
-Jobs:
+jobs:
   deploy-lambda: # Name of our job
     runs-on: ubuntu-latest # Sets or specifies the runner
     stepes:
